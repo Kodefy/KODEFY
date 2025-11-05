@@ -1,16 +1,32 @@
-## Hi there 👋
+# We are KODEFY
 
-<!--
-**Kodefy/KODEFY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Turning ideas into digital experiences that build trust and help your business grow.**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🏷️ Who We Are
+KODEFY is a **digital agency** built on **trust, collaboration, and a personal touch**.  
+We help businesses turn ideas into meaningful digital experiences — from building your online presence to developing solutions that drive growth.
+
+We’re not just service providers, we’re your **trusted partner** in digital growth.
+
+---
+
+### 🌐 What We Do
+- Web development & digital solutions  
+- Coming soon
+
+---
+
+### 💡 Our Vision
+> Helping your business grow through digital solutions built on trust and impact.
+
+---
+
+### 🌱 Let’s Connect
+📧 kodefy.web@gmail.com  
+🌍 [Coming soon — kodefy.web](#)
+
+---
+
+_© 2025 KODEFY_
