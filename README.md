@@ -19,13 +19,12 @@ We’re not just service providers, we’re your **trusted partner** in digital 
 ---
 
 ### 💡 Our Vision
-> Helping your business grow through digital solutions built on trust and impact.
+Helping your business grow through digital solutions built on trust and impact.
 
 ---
 
 ### 🌱 Let’s Connect
 📧 kodefy.web@gmail.com  
-🌍 [Coming soon — kodefy.web](#)
 
 ---
 
