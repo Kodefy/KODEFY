@@ -5,7 +5,7 @@
 ---
 
 ### 🏷️ Who We Are
-KODEFY is a **digital agency** built on **trust, collaboration, and a personal touch**.  
+KODEFY is a **digital studio** built on **trust, collaboration, and a personal touch**.  
 We help businesses turn ideas into meaningful digital experiences — from building your online presence to developing solutions that drive growth.
 
 We’re not just service providers, we’re your **trusted partner** in digital growth.
